@@ -19,7 +19,7 @@ The interactions should be kept as simple as possible. For now here's a short li
 
 * **Plant and Harvest** It's a farming game after all. Players will be able to plant potatoes, wait until they grow, then harvest them. Note that the world is not based on a grid. Meaning that player can plant where they want.
 
-* ** Autonomous Potatoes** That's a weird one. If the player doesn't harvest the potatoes when they are ready, they'll grow out of the ground. And become alive. For they will just passively walk around the farm.
+* **Autonomous Potatoes** That's a weird one. If the player doesn't harvest the potatoes when they are ready, they'll grow out of the ground. And become alive. For they will just passively walk around the farm.
 
 * **Inventory Management** Player will have access to a basic inventory where they can stack up potatoes or tools available to them. Once something is selected in the inventory, it goes into the player's hand.
 
