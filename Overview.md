@@ -26,7 +26,14 @@ The interactions should be kept as simple as possible. For now here's a short li
 
 # Target Platforms
 
+Pc and/or browser?? This game would need an accessible platform while not being dragging for us. Itch.io seems like a good place.
+
+
 # Project Scope
+
+The project needs to be minimal at this stage. Small steps with fast execution is essential for quick prototyping. With a long distance and different time zone workflow, it's easy to make pushes and commits without too much conflict. It creates a perfect rotation during a 24h period.
+
+However, this also means communication will also be at its lowest. That's why it's important to have as much as possible daily scrums meeting not to get out of reach. Plus, after each working session, it would be nice to leave an update on the work done in the dev notes in the wiki, so we can always see what has been done.
 
 # Influence
 
